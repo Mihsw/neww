@@ -2,10 +2,26 @@
 <html>
 <head>
     <title>2D Car Racing Simulator</title>
+    <style>
+        * { margin: 0; padding: 0; }
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #000;
+        }
+        canvas {
+            display: block;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
 </head>
-<link rel="stylesheet" href="style.css">
 <body>
-    <canvas id="gameCanvas" width="800" height="600"></canvas>
-<script src="main.js"></script>
+    <canvas id="gameCanvas"></canvas>
+    <script src="main.js"></script>
 </body>
 </html>
