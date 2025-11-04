@@ -1,9 +1,9 @@
 # Racing Simulator Documentation
 
 ## Project Structure
-- `main.html`: Main HTML file containing the canvas and basic structure
-- `main.js`: Core game logic and rendering
-- `main.css`: Styling for the canvas and fullscreen setup
+- "main.html": Main HTML file containing the canvas and basic structure
+- "main.js": Core game logic and rendering
+- "main.css": Styling for the canvas and fullscreen setup
 
 ## Current Features
 
@@ -15,7 +15,7 @@
 - Track collision detection to keep cars within bounds
 
 ### Player Car
-- Red-colored vehicle
+- Color customization with real-time color picker
 - Arrow key controls:
   - Up/Down: Acceleration/Braking
   - Left/Right: Steering
@@ -79,7 +79,11 @@
 
 ### Vehicle Improvements
 - 1. Different car types with unique characteristics
-- 2. Car customization options
+- 2. Car customization options:
+   - Car size adjustments
+   - Different car shapes
+   - Custom AI car colors
+   - Body kits and accessories
 - 3. Damage system
 - 4. Fuel management
 - 5. Tire wear simulation
@@ -98,31 +102,32 @@
 - 8. Spectator mode
 
 ### UI/UX Improvements
-1. Main menu
-2. Settings menu with:
+- 1. Main menu
+- 2. Settings menu with:
    - Graphics options
    - Control customization
    - Sound settings
    - Difficulty levels
-3. Minimap
-4. Race statistics
-5. Performance metrics
-6. Achievement system
-7. Tutorial mode
-8. Help overlay
+   - Car customization presets
+- 3. Minimap
+- 4. Race statistics
+- 5. Performance metrics
+- 6. Achievement system
+- 7. Tutorial mode
+- 8. Help overlay
 
 ### Audio Features
-1. Engine sounds
-2. Collision effects
-3. Background music
-4. Track ambiance
-5. UI sound effects
-6. Voice announcements
-7. Radio system
-8. Custom music support
+- 1. Engine sounds
+- 2. Collision effects
+- 3. Background music
+- 4. Track ambiance
+- 5. UI sound effects
+- 6. Voice announcements
+- 7. Radio system
+- 8. Custom music support
 
 ### Technical Improvements
-- 1. Save/load system
+- 1. Save/load system for car customizations
 - 2. Performance optimization
 - 3. Better AI behaviors
 - 4. Advanced physics engine

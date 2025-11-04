@@ -87,7 +87,8 @@ const ctx = canvas.getContext('2d');
             rotation: Math.PI,
             acceleration: 0.3,
             maxSpeed: 8,
-            friction: 0.98
+            friction: 0.98,
+            color: '#ff0000'
         };
 
         const keys = {
@@ -107,6 +108,14 @@ const ctx = canvas.getContext('2d');
             if (keys.hasOwnProperty(e.key)) {
                 keys[e.key] = false;
             }
+        });
+
+        const colorPicker = document.getElementById('carColor');
+        colorPicker.addEventListener('input', (e) => {
+            car.color = e.target.value;
+        });
+        colorPicker.addEventListener('change', (e) => {
+            car.color = e.target.value;
         });
 
         function isCarOnTrack(x, y) {
@@ -170,7 +179,7 @@ const ctx = canvas.getContext('2d');
             ctx.save();
             ctx.translate(car.x, car.y);
             ctx.rotate(car.rotation);
-            ctx.fillStyle = 'red';
+            ctx.fillStyle = car.color;
             ctx.fillRect(-car.width/2, -car.height/2, car.width, car.height);
             
             ctx.fillStyle = 'yellow';
